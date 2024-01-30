@@ -3,3 +3,5 @@ SEC-350
 * [[ 1.1 VYOS ]]
 
 * [[ 1.1 SYSLOG ]]
+
+* [[ 2.1 Time Settings ]]
