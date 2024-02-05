@@ -5,3 +5,5 @@ SEC-350
 * [[ 1.1 SYSLOG ]]
 
 * [[ 2.1 Time Settings ]]
+
+* [[ 2.2 Syslog Organization ]]
