@@ -9,3 +9,5 @@ SEC-350
 * [[ 2.2 Syslog Organization ]]
 
 * [[ 3.1 Segmentation ]]
+
+* [[ 3.2 Wazuh ]]
