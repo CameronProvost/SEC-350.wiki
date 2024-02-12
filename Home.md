@@ -7,3 +7,5 @@ SEC-350
 * [[ 2.1 Time Settings ]]
 
 * [[ 2.2 Syslog Organization ]]
+
+* [[ 3.1 Segmentation ]]
