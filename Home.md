@@ -11,3 +11,5 @@ SEC-350
 * [[ 3.1 Segmentation ]]
 
 * [[ 3.2 Wazuh ]]
+
+* [[ 4.1 Firewalls 1]]
