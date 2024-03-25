@@ -13,3 +13,5 @@ SEC-350
 * [[ 3.2 Wazuh ]]
 
 * [[ 4.1 Firewalls 1]]
+
+* [[ 6.1 Port Forwarding and Jump Boxes ]]
