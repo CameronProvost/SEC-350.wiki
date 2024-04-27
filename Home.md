@@ -15,3 +15,5 @@ SEC-350
 * [[ 4.1 Firewalls 1]]
 
 * [[ 6.1 Port Forwarding and Jump Boxes ]]
+
+* [[ 10.2 Windows Logging ]]
